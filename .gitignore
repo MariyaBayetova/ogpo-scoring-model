@@ -1,0 +1,7 @@
+*.csv
+!results/results_test_v6.csv
+!results/results_test_final.csv
+data/
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
